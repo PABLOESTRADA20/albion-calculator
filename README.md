@@ -6,8 +6,8 @@ oportunidad disponible.
 
 ## Requisitos
 
-- Node.js 20+
-- pnpm (proyecto configurado con pnpm workspaces)
+- Node.js 26+
+- pnpm 12.25.1 (proyecto configurado con pnpm workspaces)
 
 ## Puesta en marcha
 
